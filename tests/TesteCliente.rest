@@ -11,7 +11,7 @@ POST http://127.0.0.1:8000/cliente/ HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "João da Silva",
+    "nome": "gabriel Silva",
     "cpf": "12345678900",
     "telefone": "49999999999"
 }
@@ -22,9 +22,9 @@ PUT http://127.0.0.1:8000/cliente/2 HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Alisson Rafael da cruz velho",
+    "nome": "Leandro Jader Ramos Nunes",
     "cpf": "12345678900",
-    "telefone": "49988888888"
+    "telefone": "49998000004"
 }
 
 

@@ -13,7 +13,7 @@ content-type: application/json
 {
     "nome": "Notebook Dell",
     "descricao": "Notebook i5 16GB RAM",
-    "cpf": "00000000000",
+    "cpf": "02356874598",
     "foto": "MTIzNA==",
     "valor_unitario": 3500
 }
@@ -23,12 +23,14 @@ PUT http://127.0.0.1:8000/produto/2 HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Notebook Dell Atualizado",
+    "nome": "Notebook Accer Novo",
     "descricao": "Notebook i7 16GB RAM",
-    "cpf": "00000000000",
+    "cpf": "32568974589",
     "foto": "MTIzNA==",
     "valor_unitario": 4200
 }
 
 ### Verbo DELETE – excluir produto
 DELETE http://127.0.0.1:8000/produto/3 HTTP/1.1
+
+#Leandro Jader

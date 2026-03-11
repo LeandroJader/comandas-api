@@ -13,3 +13,5 @@ app.include_router(ProdutoRouter.router)
 
 if __name__ == "__main__":
     uvicorn.run('main:app', host=HOST, port=int(PORT), reload=RELOAD)
+
+    #Leandro Jader
