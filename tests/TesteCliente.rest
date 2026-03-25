@@ -1,9 +1,11 @@
+#Leandro Jader Ramos Nunes
+#http://localhost:8000/docs#/
 ### Verbo GET – listar todos os clientes
 GET http://localhost:8000/cliente/ HTTP/1.1
 
 
 ### Verbo GET – listar um cliente pelo ID
-GET http://localhost:8000/cliente/10 HTTP/1.1
+GET http://localhost:8000/cliente/1 HTTP/1.1
 
 
 ### Verbo POST – adicionar cliente
@@ -11,9 +13,9 @@ POST http://127.0.0.1:8000/cliente/ HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "gabriel Silva",
-    "cpf": "12345678900",
-    "telefone": "49999999999"
+    "nome": "Leandro Jader Ramos Nunes turma 1",
+    "cpf": "01201545987",
+    "telefone": "49998098493"
 }
 
 
@@ -22,11 +24,11 @@ PUT http://127.0.0.1:8000/cliente/2 HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Leandro Jader Ramos Nunes",
-    "cpf": "12345678900",
-    "telefone": "49998000004"
+    "nome": "Leandro Jader Ramos Nunes turma 1",
+    "cpf": "13345648900",
+    "telefone": "49988888800"
 }
 
 
 ### Verbo DELETE – excluir cliente
-DELETE http://127.0.0.1:8000/cliente/3 HTTP/1.1
+DELETE http://127.0.0.1:8000/cliente/2 HTTP/1.1

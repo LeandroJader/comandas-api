@@ -1,3 +1,5 @@
+#Leandro Jader Ramos Nunes
+#http://localhost:8000/docs#/
 ### Verbo GET – listar todos
 GET http://localhost:8000/funcionario/ HTTP/1.1
 
@@ -9,9 +11,9 @@ POST http://127.0.0.1:8000/funcionario/ HTTP/1.1
 content-type: application/json
 
 {
-    "nome" : "Leandro Jader Ramos Nunes",
+    "nome" : "Leandro Jader Ramos Nunes turma 1",
     "matricula" : "lu12353",
-    "cpf" : "1",
+    "cpf" : "3",
     "telefone" : "tel2383738",
     "grupo" : 1,
     "senha" : "ee29eb4a8725678278ac4320e7"
@@ -24,13 +26,11 @@ content-type: application/json
 {
     "nome" : "Leandro Jader Ramos Nunes",
     "matricula" : "lu12353",
-    "cpf" : "1",
+    "cpf" : "7",
     "telefone" : "tel2383738",
     "grupo" : 1,
     "senha" : "dc7378a6b6316017b81c51d720e7"
 }
 
 ### Verbo DELETE - excluir
-DELETE http://127.0.0.1:8000/funcionario/3 HTTP/1.1
-
-#Leandro Jader 
+DELETE http://127.0.0.1:8000/funcionario/1 HTTP/1.1
