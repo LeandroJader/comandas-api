@@ -14,8 +14,8 @@ content-type: application/json
 
 {
     "nome": "Leandro Jader Ramos Nunes turma 1",
-    "cpf": "01201545987",
-    "telefone": "49998098493"
+    "cpf": "12344p00f30",
+    "telefone": "49995599999"
 }
 
 
@@ -24,7 +24,7 @@ PUT http://127.0.0.1:8000/cliente/2 HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Leandro Jader Ramos Nunes turma 1",
+    "nome": "Leandro Jader Ramos Nunes",
     "cpf": "13345648900",
     "telefone": "49988888800"
 }
