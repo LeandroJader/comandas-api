@@ -1,4 +1,4 @@
-#Leandro Jader Ramos Nunes
+#Leandro Jader
 from pydantic import BaseModel, ConfigDict
 from typing import Optional
 
