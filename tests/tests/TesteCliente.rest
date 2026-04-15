@@ -1,4 +1,4 @@
-#Leandro Jader Ramos Nunes
+#leandro jader
 #http://localhost:8000/docs#/
 ### Verbo GET – listar todos os clientes
 GET http://localhost:8000/cliente/ HTTP/1.1
@@ -13,7 +13,7 @@ POST http://127.0.0.1:8000/cliente/ HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Leandro Jader Ramos Nunes turma 1",
+    "nome": "leandro jader turma 1",
     "cpf": "12344p00f30",
     "telefone": "49995599999"
 }
@@ -24,7 +24,7 @@ PUT http://127.0.0.1:8000/cliente/2 HTTP/1.1
 content-type: application/json
 
 {
-    "nome": "Leandro Jader Ramos Nunes",
+    "nome": "leandro jader",
     "cpf": "13345648900",
     "telefone": "49988888800"
 }

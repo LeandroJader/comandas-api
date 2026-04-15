@@ -1,4 +1,4 @@
-#Leandro Jader
+#leandro jader
 from pydantic import BaseModel, ConfigDict
 from typing import Optional
 
